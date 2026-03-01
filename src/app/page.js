@@ -1,0 +1,24 @@
+import About from "./home/WhyChooseUs";
+import Doctors from "./home/DoctorsComp";
+import Hero from "./home/Hero";
+import AboutUs from "./home/AboutUs";
+import WhyChooseUs from "./home/WhyChooseUs";
+import Faqs from "./home/Faqs";
+import BookAppointmentCTA from "./home/BookAppointmentCTA";
+import Testimonials from "./home/Testimonials";
+import OurServices from "./home/OurServices";
+
+export default function Home() {
+  return (
+    <div className="">
+      <Hero />
+      <AboutUs />
+      <Doctors />
+      <OurServices />
+      <WhyChooseUs />
+      <BookAppointmentCTA />
+      <Testimonials />
+      <Faqs />
+    </div>
+  );
+}
